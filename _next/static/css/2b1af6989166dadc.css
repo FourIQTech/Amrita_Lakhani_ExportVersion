@@ -4,3 +4,5 @@
 @media (max-width:900px) and (orientation:landscape){.home-hero-portal-label{font-size:clamp(8px,1.85vw,14.4px)!important;letter-spacing:.015em!important;padding-left:2px!important;padding-right:2px!important}}
 
 @media(max-aspect-ratio:19/25){.home-hero-portals{display:none!important}}
+
+main.projects-white-page h1 svg[viewBox="0 0 200 120"]{display:none!important}
