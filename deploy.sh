@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 
-deploy_path=/home1/amritalakhani/public_html
+deploy_path=/home1/samridff/public_html
 git_bin=/usr/local/cpanel/3rdparty/bin/git
 
 if [[ ! -d "$deploy_path" ]]; then
