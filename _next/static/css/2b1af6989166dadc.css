@@ -2,3 +2,5 @@
 .home-hero-mobile-shade{display:none}@media(max-aspect-ratio:19/25){.home-hero-mobile-shade{display:block}}
 
 @media (max-width:900px) and (orientation:landscape){.home-hero-portal-label{font-size:clamp(8px,1.85vw,14.4px)!important;letter-spacing:.015em!important;padding-left:2px!important;padding-right:2px!important}}
+
+@media(max-aspect-ratio:19/25){.home-hero-portals{display:none!important}}
