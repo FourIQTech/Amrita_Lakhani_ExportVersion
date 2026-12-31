@@ -6,4 +6,4 @@
 @media(max-aspect-ratio:19/25){.home-hero-portals{display:none!important}}
 
 /* The studio header has no divider in the design. */
-body > div > header,body > div > header > div.relative{border-bottom:0!important;box-shadow:none!important}body:has(main.projects-white-page) > div > header::after{content:""!important;position:absolute;left:0;right:0;bottom:-1px;height:2px;background:var(--color-page-background);pointer-events:none;z-index:20}
+body:has(main:is(.projects-white-page,[class*="about_page__"])){background:var(--color-page-background)}body:has(main:is(.projects-white-page,[class*="about_page__"])) > div:has(> header){background:transparent!important}body > div > header,body > div > header > div.relative{border-bottom:0!important;box-shadow:none!important}
